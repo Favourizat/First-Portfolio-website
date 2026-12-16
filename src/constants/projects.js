@@ -39,7 +39,7 @@ const projects = [
   image: "/projects/Maisonelle hero.png",
 
   description:
-    "A modern e-commerce platform designed to provide customers with a seamless online furniture shopping experience. Built using Next.js, React, and Tailwind CSS, with an Express.js backend and PostgreSQL database managed through Prisma ORM. The platform features dynamic product listings, product detail pages, category-based browsing, shopping cart functionality, secure user authentication, and Paystack payment integration. Designed with a responsive, user-friendly interface to deliver a smooth shopping experience across desktop, tablet, and mobile devices.",
+    "A modern e-commerce platform designed to provide customers with a seamless online furniture shopping experience. Built using Next.js, React, and Tailwind CSS, with an Express.js backend and PostgreSQL database managed through Prisma ORM. The platform features dynamic product listings, product detail pages, category-based browsing, shopping cart functionality, secure user authentication, and Paystack payment integration.",
 
   technologies: [
     "HTML5",
