@@ -31,30 +31,36 @@ const projects = [
     live: "https://lumeabrand.vercel.app/",
   },
 
-  {
-    id: 2,
-    title: "ParagonPlusCare",
+  
+{
+  id: 2,
+  title: "Maisonelle",
 
-    image: "/projects/paragonpluscare.png",
+  image: "/projects/Maisonelle hero.png",
 
-    description:
-      "A responsive healthcare and care website designed to provide patients and service users with accessible information and a seamless digital experience. Built as part of a collaborative development team using modern frontend technologies alongside PHP and Laravel, the platform delivers responsive interfaces, intuitive navigation, structured service information, and user-focused functionality across desktop, tablet, and mobile devices.",
+  description:
+    "A modern e-commerce platform designed to provide customers with a seamless online furniture shopping experience. Built using Next.js, React, and Tailwind CSS, with an Express.js backend and PostgreSQL database managed through Prisma ORM. The platform features dynamic product listings, product detail pages, category-based browsing, shopping cart functionality, secure user authentication, and Paystack payment integration. Designed with a responsive, user-friendly interface to deliver a smooth shopping experience across desktop, tablet, and mobile devices.",
 
-    technologies: [
-      "HTML5",
-      "CSS3",
-      "JavaScript (ES6+)",
-      "React",
-      "Next.js",
-      "Tailwind CSS",
-      "PHP",
-      "Laravel",
-      "Git",
-      "GitHub"
-    ],
-    github: "https://github.com/Hydrogensh/paragonpluscare.git",
-    live: "https://paragonpluscare.co.uk/",
-  },
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES6+)",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "Prisma ORM",
+    "Paystack",
+    "Git",
+    "GitHub"
+  ],
+
+  github: "https://github.com/Favourizat/maisonelle",
+  live: "https://maisonelle.vercel.app/",
+},
+
 
 
   {
@@ -92,113 +98,35 @@ const projects = [
     live: "https://mare-vista.vercel.app/",
   },
 
-  {
-    id: 4,
-    title: "Livewell",
+  
+{
+  id: 4,
+  title: "Delivo",
 
-    image: "/projects/Livewell-portfolio-picture.png",
+  image: "/projects/Delivo hero.png",
 
-    description:
-      "A responsive real estate website built with React, Tailwind CSS, and Firebase, designed to provide a smooth and intuitive property discovery experience. The platform features dynamic property listings, detailed property pages, property search and filtering, user authentication, and a favorites system that allows users to save properties for easy access. It also includes responsive layouts and reusable components to ensure a consistent experience across all devices.",
-    technologies: [
-      "React",
-      "Vite",
-      "JavaScript (ES6+)",
-      "Tailwind CSS",
-      "React Router",
-      "Firebase",
-      "Firebase Authentication",
-      "EmailJS",
-      "React Toastify",
-      "React Icons",
-      "Lucide React",
-      "Git",
-      "GitHub",
-      "Vercel"
-    ],
+  description:
+    "A full-stack delivery and logistics platform designed to simplify delivery management and provide users with a seamless order-tracking experience. Built with Next.js, React, Tailwind CSS, Node.js, and Express.js, with PostgreSQL managed through Prisma ORM. The platform features user authentication, delivery order management, order tracking, an administrative dashboard, and location lookup powered by Mapbox geocoding.",
 
-    github: "https://github.com/Favourizat/Livewell.git",
+  technologies: [
+    "Next.js",
+    "React",
+    "JavaScript (ES6+)",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "Prisma ORM",
+    "bcryptjs",
+    "REST APIs",
+    "Git",
+    "GitHub"
+  ],
 
-    live: "https://livewell-red.vercel.app/",
-  },
+  github: "https://github.com/Favourizat/Delivo.git",
 
-  // {
-  //   id: 3,
-  //   title: "TripSphere",
-
-  //   image: "/projects/TripSphere-Portfolio.png",
-
-  //   description:
-  //     "A responsive travel booking website built with React, Tailwind CSS, featuring holiday packages, popular destinations, flight and hotel search, tour details, booking functionality, and a seamless experience across desktop and mobile devices.",
-
-  //   technologies: [
-  //     "React.js",
-  //     "JavaScript(ES6 +)",
-  //     "Vite",
-  //     "Tailwind CSS",
-  //     "React",
-  //     "Lucide React",
-  //     "React Icons",
-  //     "React Toastify",
-  //     "EmailJS",
-  //     "Git",
-  //     "GitHub",
-  //     "React Router",
-  //     "Vercel",
-  //   ],
-
-  //   github: "https://github.com/Favourizat/TripSphere.git",
-
-  //   live: "https://trip-sphere-vert.vercel.app/",
-  // },
-
-  // {
-  //   id: 4,
-  //   title: "moviela-movie-search-app",
-
-  //   image: "/projects/Moviela.png",
-
-  //   description:
-  //     "A responsive movie discovery application built with React and Tailwind CSS, allowing users to search movies, view detailed information, manage favorites, and authenticate securely using Firebase.",
-
-  //   technologies: [
-  //     "React",
-  //     "Vite",
-  //     "Tailwind CSS",
-  //     "JavaScript (ES6+)",
-  //     "React Router",
-  //     "Firebase Authentication",
-  //     "TMDB API",
-  //     "Git & GitHub",
-  //     "Vercel"
-  //   ],
-  //   github: "https://github.com/Favourizat/Moviela.git",
-
-  //   live: "https://moviela-weld.vercel.app/",
-  // },
-
-  // {
-  //   id: 4,
-
-  //   title: "VastuSpaze",
-
-  //   image: "/projects/VastuSpaze.png",
-
-  //   description:
-  //     "A responsive construction company website built to highlight services, projects, and brand credibility with a modern layout and user-focused design",
-
-  //   technologies: [
-  //     "React",
-  //     "Tailwind CSS",
-  //     "Vite",
-  //     "Git & GitHub",
-  //     "Vercel"
-  //   ],
-
-  //   github: "https://github.com/Favourizat/VastuSpaze.git",
-
-  //   live: "https://vastu-spaze-t4py.vercel.app",
-  // },
+  live: "https://delivo-gamma.vercel.app/",
+},
 
 ]
 
